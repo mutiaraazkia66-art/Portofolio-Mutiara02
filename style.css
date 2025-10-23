@@ -1,0 +1,153 @@
+/* Reset CSS */
+body, h1, h2, h3, p, ul, li, a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: #E0F2F7; /* Biru laut sangat muda */
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #008B8B; /* Teal */
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigasi */
+nav {
+    background-color: #B0E2FF; /* Biru langit terang */
+    padding: 0.5rem 0;
+    text-align: center;
+    border-bottom: 2px solid #ADD8E6; /* Biru muda */
+}
+
+nav ul {
+    display: inline-block;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #006400; /* Hijau tua (rumput laut) */
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #008B8B; /* Teal saat hover */
+}
+
+/* Konten Utama */
+main {
+    padding: 20px 0;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #008B8B; /* Teal */
+    font-size: 2rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ADD8E6; /* Biru muda */
+    padding-bottom: 5px;
+}
+
+/* Gaya Khusus untuk Halaman */
+#index p {
+    font-size: 1.1rem;
+}
+
+#profil p {
+    line-height: 1.8;
+}
+
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#gallery img {
+    width: 30%;
+    margin-bottom: 20px;
+    border: 3px solid #ADD8E6; /* Biru muda */
+    transition: transform 0.3s ease;
+}
+
+#gallery img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+#kontak form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: 0 auto;
+}
+
+#kontak label {
+    color: #008B8B; /* Teal */
+    margin-top: 10px;
+}
+
+#kontak input,
+#kontak textarea {
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #F0FFFF; /* Azure */
+    color: #333;
+    border: 1px solid #ADD8E6; /* Biru muda */
+}
+
+#kontak button {
+    background-color: #008B8B; /* Teal */
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#kontak button:hover {
+    background-color: #006400; /* Hijau tua (rumput laut) */
+}
+
+/* Footer */
+footer {
+    background-color: #008B8B; /* Teal */
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
